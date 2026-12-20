@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "versionmenu",
+  "version": "${version}",
+  "name": "Version Menu",
+  "description": "Контекстное меню по правой кнопке мыши с показом версии Minecraft поверх интерфейса.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.versionmenu.VersionMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
